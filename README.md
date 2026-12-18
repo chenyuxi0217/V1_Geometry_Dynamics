@@ -220,8 +220,12 @@ See the [AllenSDK cache documentation](https://allensdk.readthedocs.io/en/latest
 
 ## Citation and license
 
-The associated manuscript is under review. For the underlying dataset, cite:
+For the article, cite:
 
-Siegle JH et al. (2021). *Survey of spiking in the mouse visual system reveals functional hierarchy.* Nature 592:86–92. DOI: 10.1038/s41586-020-03171-x.
+Chen Y (2026). *Population dimensionality and timescale organization in mouse V1 under grating and natural movie stimulation.* eNeuro 13(11):ENEURO.0220-26.2026. DOI: [10.1523/ENEURO.0220-26.2026](https://doi.org/10.1523/ENEURO.0220-26.2026).
+
+For the underlying dataset, cite:
+
+Siegle JH et al. (2021). *Survey of spiking in the mouse visual system reveals functional hierarchy.* Nature 592:86–92. DOI: [10.1038/s41586-020-03171-x](https://doi.org/10.1038/s41586-020-03171-x).
 
 Repository code is distributed under the MIT License; see `LICENSE`. Allen Institute datasets and stimulus templates are obtained separately; consult the provider's documentation for their access and reuse conditions.
